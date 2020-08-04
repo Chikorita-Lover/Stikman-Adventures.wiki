@@ -1,0 +1,1 @@
+Welcome to the *Stikman Adventures* wiki! This database contains pages going over the important parts of the game.
