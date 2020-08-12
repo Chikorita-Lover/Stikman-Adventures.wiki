@@ -13,7 +13,7 @@ The **Reflective Skill Stone** makes all projectiles bounce off the player's mel
 The **Shell Skill Stone** overrides the player's shield to become a forcefield that blocks any attack. The forcefield breaks after one hit, and requires time to become usable again.
 
 ## Unnamed
-This Skill Stone lets the player use any weapon class regardless of the [[character]] they're playing as. Decreases attack power.
+This Skill Stone lets the player use any weapon class regardless of the [[character|Characters]] they're playing as. Decreases attack power.
 
 ## Charger
 The **Charger Skill Stone** lets the player dash into [[enemies]], dealing damage.
